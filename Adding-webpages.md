@@ -17,7 +17,7 @@ The method is optional and indicated what request is being send. In case forms w
 Following the @RequestMapping is a regular method:  
        `public ModelAndView exampleMethod() {
            return new ModelAndView("login");
-       }  `
+       }  `   
 The method above returns the login webpage.
 
 ##Adding security
