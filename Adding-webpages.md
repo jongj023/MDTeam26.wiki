@@ -11,13 +11,13 @@ Create a new HTML file under /src/main/webapp/WEB-INF/pages. Add the content acc
 
 ##Add Controller
 If the feature/webpage has an entirely new responsibility, add a new Controller class. At the top, place an @Controller tag to indicate its function. Next up, add the appropriate Request method. This is done with the following template:  
-`@RequestMapping(value = "/login", method = RequestMethod.GET)`
+`@RequestMapping(value = "/login", method = RequestMethod.GET)`  
 The value is the URL that the RequestMapping will be associated with.  
 The method is optional and indicated what request is being send. In case forms where both GET and POST is used, this is the way to differentiate with the two methods and URLs.  
 Following the @RequestMapping is a regular method:  
-       public ModelAndView exampleMethod() {
+       `public ModelAndView exampleMethod() {
            return new ModelAndView("login");
-       }  
+       }  `
 The method above returns the login webpage.
 
 ##Adding security
