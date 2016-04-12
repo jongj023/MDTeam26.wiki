@@ -7,7 +7,7 @@ Adding a webpages requires 3 steps.
 3. Configuring the security.   
 
 ##Add the HMTL
-Create a new HTML file under /src/main/webapp/WEB-INF/pages. Add the content accordingly.
+Create a new HTML file under /src/main/webapp/WEB-INF/pages. Add the content accordingly. Remember to add the appropriate Thymeleaf text.
 
 ##Add Controller
 If the feature/webpage has an entirely new responsibility, add a new Controller class. At the top, place an @Controller tag to indicate its function. Next up, add the appropriate Request method. This is done with the following template:  
